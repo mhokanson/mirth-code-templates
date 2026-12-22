@@ -20,6 +20,16 @@ These templates were written by Mike Hokanson as an interface engineer at Relian
 
 Each template's `.md` file covers the function signature, a usage example, a before/after message where it helps, and the gotchas.
 
+## Examples
+
+The [examples](examples/README.md) folder holds patterns rather than templates: a destination's settings and scripts as they would sit in a channel. They are simplified illustrations to read and adapt, not drop-in code.
+
+| Example | What it shows |
+| --- | --- |
+| [delayed-delivery](examples/delayed-delivery/README.md) | A destination that uses [holdOrRelease](templates/holdOrRelease.md) to hold each result so a newer copy can replace it |
+| [wait-for-it](examples/wait-for-it/README.md) | Mirth's queue as a timer: retry until a related record exists, then send it |
+| [errors-and-audit](examples/errors-and-audit/README.md) | Settings that fail loud, errors written onto the message, and one audit entry per delivery |
+
 ## Using these
 
 The code runs on Mirth Connect and on Open Integration Engine (OIE), its open-source continuation. To add a template:

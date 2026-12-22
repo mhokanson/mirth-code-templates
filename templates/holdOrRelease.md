@@ -50,6 +50,8 @@ if (decision.action === 'discard') {
 // decision.action === 'send': open the connection and deliver here
 ```
 
+For a whole destination around this call (the transformer step that works out the hold settings, and a writer that delivers over MLLP), see [examples/delayed-delivery](../examples/delayed-delivery/README.md).
+
 ## Example
 
 Three copies of order `20001` arrive for an office with a 30-minute hold:
